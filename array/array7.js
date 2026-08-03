@@ -1,9 +1,9 @@
 const fruits = ["Cherry","Apple","Banana"]
 
-// fruits.sort()                               // it will modifty original array into ascending order
-// console.log(fruits)                         // [ 'Apple', 'Banana', 'Cherry' ]
+fruits.sort()                               // it will modifty original array into ascending order
+console.log(fruits)                         // [ 'Apple', 'Banana', 'Cherry' ]
 
-const sortedFruits = [...fruits].sort()        // used spread operator
+const sortedFruits = [...fruits].sort()        // used spread operator to not modify original one
 console.log(fruits)                            // [ 'Cherry', 'Apple', 'Banana' ]
 console.log(sortedFruits)                      // [ 'Apple', 'Banana', 'Cherry' ]
 

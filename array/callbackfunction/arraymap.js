@@ -17,7 +17,7 @@ let arr1=arr.map(function(abc)
 // We print the new array to the console
 // Output will be: [ 3, 6, 9, 12 ]  — each item from arr is multiplied by 3
 console.log(arr1);
-
+console.log(arr);
 // This does the same thing as above but uses an ARROW FUNCTION
 // Each item from 'arr' is received as 'xyz' and multiplied by 5
 // The results are collected into a new array called 'arr2'
