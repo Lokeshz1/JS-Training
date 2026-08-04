@@ -16,4 +16,4 @@ console.log(tool.toUpperCase());    //PLAYWRIGHT
 console.log(tool.includes("t"));    // t found so true
 console.log(tool.includes("j"));    // j not found false
 
-console.log(tool.concat(" "+language));
+console.log(tool.concat(" "+language));   // Playwright JavaScript

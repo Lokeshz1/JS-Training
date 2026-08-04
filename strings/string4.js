@@ -1,10 +1,10 @@
 let str="JavaScript With Playwright";
 
-let result=str.substring(2); // start from 0 , 1 , 2 ,3
+let result=str.substring(2); 
 
-console.log(result);
+console.log(result);                // vaScript With Playwright
 
-console.log(str.substring(0,3)) // end index is not included
+console.log(str.substring(0,3))     // Jav
 
-console.log(str.slice(0, 4)); // end index is not included
-console.log(str.slice(4));
+console.log(str.slice(0, 4));       // Java
+console.log(str.slice(4));          // Script With Playwright
